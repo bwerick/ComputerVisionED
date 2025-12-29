@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# OpenCV / YOLO outputs
+runs/
+*.mp4
+*.avi
+
+# Model weights (keep optional)
+*.pt
+*.onnx
+
+# Logs
+*.log
+
+# Cache
+.cache/
